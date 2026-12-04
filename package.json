@@ -1,0 +1,18 @@
+{
+  "name": "claude-statusline",
+  "version": "1.0.0",
+  "description": "Status line custom para Claude Code: contexto, costo y rate limits 5h/7d",
+  "bin": {
+    "claude-statusline": "install.js"
+  },
+  "files": [
+    "install.js",
+    "statusline.js",
+    "sample-input.json"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
