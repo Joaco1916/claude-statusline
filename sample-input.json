@@ -1,0 +1,17 @@
+{
+  "cwd": "C:/dev/cgas-mobile-ui",
+  "workspace": { "current_dir": "C:/dev/cgas-mobile-ui", "repo": { "name": "cgas-mobile-ui" } },
+  "worktree": { "branch": "Sprints/Sprint10/JR/BUG-30315-Doble-Cobro" },
+  "model": { "id": "claude-opus-5[1m]", "display_name": "Opus 5 (1M)" },
+  "effort": { "level": "xhigh" },
+  "fast_mode": false,
+  "thinking": { "enabled": true },
+  "agent": { "name": "code-reviewer-pwa" },
+  "pr": { "number": 5428, "review_state": "approved" },
+  "context_window": { "used_percentage": 42.7 },
+  "cost": { "total_cost_usd": 3.6492, "total_lines_added": 412, "total_lines_removed": 87 },
+  "rate_limits": {
+    "five_hour": { "used_percentage": 18, "resets_at": 4111111111 },
+    "seven_day": { "used_percentage": 64, "resets_at": 4111111111 }
+  }
+}
