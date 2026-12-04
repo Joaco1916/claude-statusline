@@ -16,14 +16,24 @@ sesión por stdin y escribe la línea por stdout.
 | `install.js`        | Instalador: copia el script y parchea `settings.json`.          |
 | `sample-input.json` | Sesión de ejemplo, para previsualizar sin instalar nada.        |
 
-## Instalación
+## Instalación — un comando
 
-Requiere **Node** en el `PATH` (probado en v24; cualquier v18+ anda).
+Requiere **Node** en el `PATH` (probado en v24; cualquier v18+ anda) y acceso al repo
+(es privado: `gh auth login` o credenciales de git para GitHub).
 
 ```bash
-node install.js --dry-run   # muestra qué va a tocar, sin escribir
-node install.js             # instala
+npx --yes github:Joaco1916/claude-statusline             # instala
+npx --yes github:Joaco1916/claude-statusline --dry-run   # muestra qué va a tocar, sin escribir
 ```
+
+Funciona igual en PowerShell, cmd, Git Bash, macOS y Linux. Queda **global**: se escribe
+en `~/.claude/settings.json` (scope de usuario), así que aplica a toda sesión de Claude
+Code por consola, en cualquier carpeta. Solo la pisaría un `statusLine` definido en el
+`.claude/settings.json` de un proyecto puntual.
+
+Para **actualizar** a la última versión del repo, el mismo comando.
+
+Desde un clon local también sirve: `node install.js [--dry-run]`.
 
 Qué hace exactamente:
 
